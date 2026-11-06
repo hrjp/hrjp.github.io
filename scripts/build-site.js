@@ -257,7 +257,9 @@ function writeNotFound(projects) {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Page not found | Shunya Hara</title>
   <meta name="robots" content="noindex">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23000000'/%3E%3Cpath d='M18 17v30M46 17v30M18 32h28' stroke='%23ffffff' stroke-width='8'/%3E%3C/svg%3E">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
   <script>
     const routes = ${JSON.stringify(routes, null, 4)};
     const target = routes[decodeURI(location.pathname)];
