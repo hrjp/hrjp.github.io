@@ -1,0 +1,22 @@
+id: autonomous-ai-challenge-2026
+slug: autonomous-ai-challenge-2026
+title: 自動運転AIチャレンジ2026
+tag: Autonomous Driving
+year: 2026
+image: /assets/projects/autonomous-ai-challenge-2026.jpg
+summary: 4台のEVカートでレースを行う自動運転コンテスト。Sim to Real部門で7位入賞。
+legacyPaths: []
+highlights:
+  - 4台のEVカートによる自動運転レース
+  - Sim to Real部門で7位入賞
+links:
+  - label: 自動運転AIチャレンジ
+    url: https://www.jsae.or.jp/jaaic/index/
+    meta: Official website
+videos: []
+en:
+  title: Autonomous Driving AI Challenge 2026
+  summary: A four-kart autonomous EV racing competition. Finished 7th in the Sim to Real category.
+  highlights:
+    - Autonomous racing with four EV karts
+    - 7th place in the Sim to Real category
