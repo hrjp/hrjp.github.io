@@ -1,0 +1,16 @@
+id: amanojaku
+slug: amanojaku
+title: あまのじゃくゲーム
+tag: iOS Game
+year: 2026
+image: /assets/projects/amanojaku.jpg
+summary: 一番人気がない数字を予想する、1日1回の心理戦ゲーム。みんなが選ばなさそうな数字を選んでポイントを競う。
+legacyPaths: []
+links:
+  - label: あまのじゃくゲーム
+    url: https://apps.apple.com/jp/app/id6840832581
+    meta: App Store
+videos: []
+en:
+  title: Amanojaku Game
+  summary: A daily guessing game where players compete for points by choosing the least popular number.
